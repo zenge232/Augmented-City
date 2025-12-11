@@ -1,0 +1,12 @@
+{
+  "labels": ["2021", "2022", "2023", "2024"], 
+  "datasets": [
+    {
+      "label": "Natrual Forest",
+      "data": [9.8, 12, 9.2, 6.4],
+      "backgroundColor": "#4CAF50",
+      "borderColor": "#4CAF50",
+      "borderWidth": 1
+    }
+  ]
+}

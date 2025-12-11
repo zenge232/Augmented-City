@@ -1,0 +1,98 @@
+/* Whole page */
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px 20px;
+    color: #222;
+
+    /* soft, nature-y gradient background */
+    background: radial-gradient(circle at top left, #e3f7ff 0%, #f7fff5 40%, #fff4f0 100%);
+    
+}
+
+/* Main title */
+.title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 14px;
+    font-weight: bold;
+    color: #164a24;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* First paragraph text */
+p {
+    max-width: 900px;
+    margin: 0 auto 18px auto;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #333;
+}
+
+/* Chart canvas with borders that are round */
+#myChart {
+    display: block;
+    margin: 35px auto 10px auto;
+    background-color: #ffffff;
+    padding: 16px;
+    border-radius: 18px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+    max-width: 760px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#myChart:hover {
+    transform: scale(1.015);
+   
+}
+
+/* Info text under chart */
+#infoPanel {
+    max-width: 700px;
+    margin: 10px auto 0 auto;
+    font-size: 16px;
+    text-align: center;
+    color: #1f6d25;
+    font-weight: 600;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(31, 109, 37, 0.15);
+}
+
+#qrImage {
+    display: block;
+    margin: 45px auto 0 auto;
+    width: 500px; /* increased size */
+    border-radius: 18px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+    opacity: 0.97;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+#qrImage:hover {
+    transform: scale(1.1015);
+}
+
+
+/* Tiny fun accents in corners */
+body::before {
+    content: "🌿";
+    position: fixed;
+    font-size: 34px;
+    left: 10px;
+    bottom: 12px;
+    opacity: 0.35;
+}
+
+body::after {
+    content: "🦋";
+    position: fixed;
+    font-size: 30px;
+    right: 12px;
+    top: 14px;
+    opacity: 0.35;
+}
+
